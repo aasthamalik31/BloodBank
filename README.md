@@ -1,51 +1,146 @@
-# 🩸 Blood Bank Management System
+# 🩸 BloodBank  
+### 🚀 Full-Stack Blood Bank Management System (Angular + Node.js)
 
-## 📌 Overview
+<p align="center">
+  <b>Modern • Secure • Scalable • Real-Time Management</b>
+</p>
 
-A full-stack web application to manage blood donors, track blood availability, and streamline blood bank operations.
+---
 
-## 🛠 Tech Stack
+<p align="center">
+  <img src="https://img.shields.io/badge/Frontend-Angular-red?style=for-the-badge&logo=angular" />
+  <img src="https://img.shields.io/badge/Backend-Node.js-green?style=for-the-badge&logo=node.js" />
+  <img src="https://img.shields.io/badge/Database-MongoDB-darkgreen?style=for-the-badge&logo=mongodb" />
+  <img src="https://img.shields.io/badge/Project-FullStack-blue?style=for-the-badge" />
+</p>
 
-* Frontend: Angular
-* Backend: Node.js, Express
-* Database: MongoDB
+---
+
+## 🌟 About The Project
+
+**BloodBank Management System** is a full-stack web application designed to manage blood donors, track blood availability, and streamline blood bank operations.
+
+### 🎯 Objectives:
+- 🩸 Efficient donor management  
+- 📦 Real-time blood availability tracking  
+- ⚡ Fast and scalable backend  
+- 🧱 Clean and structured code  
+
+---
+
+## 🧱 Tech Stack
+
+### 🎨 Frontend
+- Angular  
+- HTML, CSS  
+- TypeScript  
+
+### ⚙️ Backend
+- Node.js  
+- Express.js  
+- MongoDB (Mongoose)  
+
+---
 
 ## ✨ Features
 
-* Donor registration and management
-* Blood availability tracking
-* Admin dashboard
-* REST API integration
+### 👤 User Features
+- 🧾 Donor Registration  
+- 🔎 Search Blood Availability  
+- 📍 View Blood Bank Details  
+- 🩸 Request Blood  
+- 📋 Track Requests  
 
-## 📂 Project Structure
+### 🛠 Admin Features
+- 🔐 Admin Login  
+- ➕ Add Blood Records  
+- 📊 Manage Donors  
+- 🔄 Update Blood Availability  
+- 📦 Manage Requests  
 
-* frontend → Angular application
-* backend → Node.js API server
+---
 
-## 🚀 How to Run Locally
+## 🧭 System Architecture
 
-### 1️⃣ Clone the repository
+---
 
+## 📁 Project Structure
+BloodBank/
+│
+├── frontend/ → Angular application
+├── backend/ → Node.js backend
+│ ├── routes/
+│ ├── models/
+│ ├── controllers/
+│ └── app.js
+│
+├── .gitignore
+└── README.md
+
+---
+
+## ⚙️ Environment Setup
+
+### Backend `.env`
+Create inside `backend/`
+PORT=4200
+MONGO_URI=your_mongodb_connection_string
+
+---
+
+## 🛠 Installation & Setup
+
+### 1️⃣ Clone Repository
 git clone https://github.com/aasthamalik31/BloodBank.git
 
-### 2️⃣ Backend setup
+cd BloodBank
+
+
+---
+
+### 2️⃣ Backend Setup
 
 cd backend
 npm install
 npm start
 
-### 3️⃣ Frontend setup
+
+---
+
+### 3️⃣ Frontend Setup
 
 cd frontend
 npm install
 ng serve
 
-## 📸 Future Improvements
 
-* Add authentication (JWT)
-* Deploy on cloud (Render / Vercel)
-* Improve UI/UX
+---
+
+## 🌐 Deployment
+
+- Backend → Render  
+- Frontend → Vercel  
+
+---
+
+## 🚀 Future Improvements
+
+- ✨ Authentication System  
+- ✨ Email Notifications  
+- ✨ Dashboard Analytics  
+- ✨ UI Improvements  
+- ✨ Mobile Responsiveness  
+
+---
 
 ## 👩‍💻 Author
 
-Aastha Malik
+### 💙 Aastha Malik  
+
+GitHub:  
+https://github.com/aasthamalik31  
+
+---
+
+<p align="center">
+⭐ If you like this project, consider giving it a star!
