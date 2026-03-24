@@ -18,9 +18,12 @@
 
 ## 🌟 About The Project
 
-**BloodBank Management System** is a full-stack web application designed to manage blood donors, track blood availability, and streamline blood bank operations.
+The **BloodBank Management System** is a full-stack web application designed to efficiently manage blood donors, track blood availability, and streamline blood bank operations.
 
-### 🎯 Objectives:
+---
+
+## 🎯 Objectives
+
 - 🩸 Efficient donor management  
 - 📦 Real-time blood availability tracking  
 - ⚡ Fast and scalable backend  
@@ -32,7 +35,8 @@
 
 ### 🎨 Frontend
 - Angular  
-- HTML, CSS  
+- HTML  
+- CSS  
 - TypeScript  
 
 ### ⚙️ Backend
@@ -62,73 +66,90 @@
 
 ## 🧭 System Architecture
 
+```
+Frontend (Angular)
+        ↓
+Backend (Node.js + Express)
+        ↓
+Database (MongoDB)
+```
+
 ---
 
 ## 📁 Project Structure
+
+```
 BloodBank/
 │
-├── frontend/ → Angular application
-├── backend/ → Node.js backend
-│ ├── routes/
-│ ├── models/
-│ ├── controllers/
-│ └── app.js
+├── frontend/              # Angular Application
+│
+├── backend/               # Node.js Backend
+│   ├── routes/            # API Routes
+│   ├── models/            # Mongoose Models
+│   ├── controllers/       # Business Logic
+│   └── app.js             # Entry Point
 │
 ├── .gitignore
 └── README.md
+```
 
 ---
 
 ## ⚙️ Environment Setup
 
-### Backend `.env`
-Create inside `backend/`
+Create a `.env` file inside the `backend/` folder:
+
+```
 PORT=4200
 MONGO_URI=your_mongodb_connection_string
+```
 
 ---
 
 ## 🛠 Installation & Setup
 
 ### 1️⃣ Clone Repository
+
+```bash
 git clone https://github.com/aasthamalik31/BloodBank.git
-
 cd BloodBank
-
+```
 
 ---
 
 ### 2️⃣ Backend Setup
 
+```bash
 cd backend
 npm install
 npm start
-
+```
 
 ---
 
 ### 3️⃣ Frontend Setup
 
+```bash
 cd frontend
 npm install
 ng serve
-
+```
 
 ---
 
 ## 🌐 Deployment
 
-- Backend → Render  
-- Frontend → Vercel  
+- 🔧 Backend → Render  
+- 🎨 Frontend → Vercel  
 
 ---
 
 ## 🚀 Future Improvements
 
-- ✨ Authentication System  
+- ✨ Authentication System (JWT / OAuth)  
 - ✨ Email Notifications  
 - ✨ Dashboard Analytics  
-- ✨ UI Improvements  
+- ✨ UI/UX Improvements  
 - ✨ Mobile Responsiveness  
 
 ---
@@ -137,10 +158,10 @@ ng serve
 
 ### 💙 Aastha Malik  
 
-GitHub:  
-https://github.com/aasthamalik31  
+- GitHub: https://github.com/aasthamalik31  
 
 ---
 
-<p align="center">
-⭐ If you like this project, consider giving it a star!
+## ⭐ Support
+
+If you like this project, consider giving it a ⭐ on GitHub!
