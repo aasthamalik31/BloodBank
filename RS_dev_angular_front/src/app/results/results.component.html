@@ -1,0 +1,63 @@
+<app-header></app-header>
+
+<div class="container">
+    
+    <h4 style="text-align: center;"><br>Results as per your query:</h4><br>
+    <div class=""  >
+        <div class=" " *ngFor = "let post of posts">
+            <!--<mat-card  *ngIf = "bloodGroup === post.bloodGroup; else elseBlock">-->
+                <!--<mat-card-header>-->
+                    <!--<mat-card-title class="person-name">-->
+                        <!--<div class="row">-->
+                            <!--<div class="name col-xl">{{post.name}}</div>-->
+                            <!--<div class="bloodGroup">{{post.Blood_group}}</div>-->
+                        <!--</div>-->
+                    <!--</mat-card-title>-->
+                    <!--<br/>-->
+                    <!--<mat-card-title>-->
+                        <!--<span class="phone-number">{{post.Mobile_No}}</span>-->
+                        <!--&lt;!&ndash; <span class="email">Email</span> &ndash;&gt;-->
+                    <!--</mat-card-title>-->
+                    <!--<br/>-->
+                    <!--<mat-card-subtitle>-->
+                        <!--<div class="location">{{post.Address}}</div>-->
+                    <!--</mat-card-subtitle>-->
+                    <!--<mat-card-content>-->
+                        <!---->
+                    <!--</mat-card-content>-->
+                <!--</mat-card-header>-->
+            <!--</mat-card>-->
+
+          <div class="card m-2">
+            <div class="card-text card-body" style="border-left: #F0B5AD solid ">
+              <div class="d-flex">
+                <div class="card rounded-pill" style="height: 60px; background-color: #d6351e">
+                <div>
+                    <p class="pt-2 px-1 text-white text-center" style="font-size: xx-large">{{post.Blood_group}}</p>
+                  </div>
+                </div>
+                <div class="pl-3">
+                  <div class="font-weight-bold" style="font-size: medium">{{post.name}}</div>
+                  <div class="font-weight-light pt-1" style="font-size: small">{{post.Mobile_No}}</div>
+
+
+                </div>
+                <div class="font-weight-bold ml-auto" style="font-size: small">{{post.how_often}}</div>
+
+
+              </div>
+            </div>
+          </div>
+
+        </div>
+        
+    </div>
+    <ng-template #elseBlock >
+        <div class="col col-xl-8">
+            <h5>No Results Found!</h5>
+        </div>
+    </ng-template>
+</div>
+
+
+<app-footer></app-footer>

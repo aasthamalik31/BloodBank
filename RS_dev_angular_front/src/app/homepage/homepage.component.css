@@ -1,0 +1,16 @@
+.title{
+  text-align: center;
+}
+.subtitle{
+  text-align: center;
+}
+.donate{
+  background-image: url('../../assets/images/images/RSlady.jpeg');
+  background-size: cover;
+  padding-top: 345px;
+  padding-bottom: 145px;
+  max-width: 1110px;
+}
+.donateTitle{
+  text-align: center;
+}

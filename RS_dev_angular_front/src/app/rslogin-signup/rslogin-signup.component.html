@@ -1,0 +1,131 @@
+<link href="//netdna.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css" rel="stylesheet" id="bootstrap-css">
+<script src="//netdna.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+<script src="//code.jquery.com/jquery-1.11.1.min.js"></script>
+<!------ Include the above in your HEAD tag ---------->
+
+<div class="bgimg" >
+
+<header style="background-color:#f44336 ;">
+  <div class="container">
+    <div class="row">
+      <div class="col-sm-6">
+        <div class="logo">Blood Bank</div>
+      </div>
+      <div class="col-sm-6 hidden-xs">
+        <div class="row">
+          <form class="form" role="form" autocomplete="off" (submit) = "add(postForm)" #postForm="ngForm">
+          <div class="col-sm-5">
+
+            <div class="form-group">
+              <input type="email" required class="form-control" placeholder="Email Address" name="email" ngModel #email="ngModel">
+
+              <!--<ng-template *ngIf ="email.invalid">-->
+                <!--Email is required-->
+              <!--</ng-template>-->
+
+              <div class="login-bottom-text checkbox hidden-sm">
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-5">
+            <div class="form-group">
+              <input type="password" required class="form-control" placeholder="Password" name="pass" ngModel #pass="ngModel">
+              <!--<div class="login-bottom-text hidden-sm"> Forgot your password?  </div>-->
+            </div>
+          </div>
+          <div class="col-sm-2">
+            <div class="form-group">
+              <button  type="submit" class="btn text-white" style="background-color: #0b0b0b">Login</button>
+            </div>
+          </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<article class="container " >
+  <div class="row">
+    <div class="col-sm-8">
+      <div class="login-main">
+
+        <h1 class="text-white">Donate <b>Blood</b>,</h1>
+        <h1  class="text-white">  Save <b>Lives,</b></h1>
+        <h1  class="text-white">  Save the <b>Futute,</b></h1>
+
+
+
+      </div>
+    </div>
+
+
+
+    <div class="col-sm-4 card mt-5">
+      <form class="form" role="form" autocomplete="off" (submit) = "addR(RSpostForm)" #RSpostForm="ngForm">
+
+
+      <h3><i class="fa fa-shield"></i> Register now</h3>
+
+        <br>
+        <div class="form-group">
+          <label class="" style="font-size: small">Name</label>
+          <input type="text" required class="form-control" placeholder="Name" name="RSName" ngModel>
+        </div>
+
+        <div class="form-group">
+          <label class="" style="font-size: small">Email Address</label>
+          <input  type="email" required class="form-control" placeholder="Email Address" name="RSemail" ngModel>
+        </div>
+
+        <div class="form-group">
+          <label class="" style="font-size: small" >Password</label>
+          <input type="password" required class="form-control" placeholder="Password" name="RSpass" ngModel>
+        </div>
+
+
+
+        <small >
+          By clicking Sign Up, you agree to our Terms and that you have read our
+          Data Use Policy, including our Cookie Use.
+        </small>
+        <div style="height:10px;"></div>
+        <div class="form-group">
+          <label class="control-label" ></label>
+          <button  type="submit" class="btn text-white" style="background-color: #0b0b0b">Sign Up</button>
+        </div>
+
+        <div class="" style="font-size: larger" *ngIf="allow">
+         Thanks for signing up!!!
+        </div>
+
+      </form>
+    </div>
+
+
+  </div>
+
+</article>
+<footer class="container " style="padding-bottom: 150px">
+  <!--<div class="footer-options">-->
+    <!--<ul>-->
+      <!--<li><a href="#">Mobile</li>-->
+      <!--<li><a href="#">Find Friends</li>-->
+      <!--<li><a href="#">Badges</li>-->
+      <!--<li><a href="#">People</li>-->
+      <!--<li><a href="#">Pages</li>-->
+      <!--<li><a href="#">Places</a></li>-->
+      <!--<li><a href="#">Games</a></li>-->
+      <!--<li><a href="#">Locations</a></li>-->
+      <!--<li><a href="#">About</a></li>-->
+    <!--</ul>-->
+  <!--</div>-->
+  <div style="clear:both"></div>
+</footer>
+
+</div>
+
+<app-footer></app-footer>
+
+
+

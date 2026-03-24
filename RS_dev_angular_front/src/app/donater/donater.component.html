@@ -1,0 +1,154 @@
+<app-header></app-header>
+
+<div class="container-fluid h-100 pt-3">
+  <div class="row">
+
+    <!--Form Donate-->
+    <div class=" col-md-9 pt-3">
+      <form (submit)="donaterData(postForm)" #postForm="ngForm">
+
+        <mat-card>
+          <h3>Donor Information</h3>
+          <div class="row">
+            <div class="name col-xl-6">
+              <mat-form-field>
+                <p>Enter Name</p>
+                <input matInput type="text" required minlength="2" #firstname="ngModel" ngModel name="humanName"/>
+                <mat-error *ngIf="firstname.invalid">
+                  Name of the human is required
+                </mat-error>
+              </mat-form-field>
+            </div>
+
+            <div class="gender">
+              <br>
+              <p>Gender</p>
+
+              <mat-radio-group aria-label="Select an option" color="warn" #gender="ngModel" ngModel name="gender"
+                               required>
+                <mat-radio-button value="Male" selected>Male</mat-radio-button>&nbsp;
+                <mat-radio-button value="Female">Female</mat-radio-button>
+              </mat-radio-group>
+              <mat-error *ngIf="gender.invalid">Please Select Gender</mat-error>
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="name col-xl-6">
+
+              <mat-form-field>
+                <mat-label>Blood Group</mat-label>
+                <mat-select #bloodGroup="ngModel" ngModel name="bloodGroup" required>
+                  <mat-option value="A+">A+</mat-option>
+                  <mat-option value="A-">A-</mat-option>
+                  <mat-option value="B+">B+</mat-option>
+                  <mat-option value="B-">B-</mat-option>
+                  <mat-option value="AB+">AB+</mat-option>
+                  <mat-option value="AB-">AB-</mat-option>
+                  <mat-option value="O+">O+</mat-option>
+                  <mat-option value="O-">O-</mat-option>
+                </mat-select>
+                <mat-error *ngIf="bloodGroup.invalid">
+                  Select Blood Group
+                </mat-error>
+              </mat-form-field>
+            </div>
+            <div class="donateReg">
+              <mat-form-field>
+                <mat-label>How often you donate blood?</mat-label>
+                <mat-select #bloodGroup="ngModel" ngModel name="bloodReg" required>
+                  <mat-option value="Yet to Donate">Yet to Donate</mat-option>
+                  <mat-option value="Regular Donor">Regular Donor</mat-option>
+                  <mat-option value="On-need Basis">On-need Basis</mat-option>
+                </mat-select>
+              </mat-form-field>
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="number col-xl-6">
+              <mat-form-field>
+                <p>Contact Number</p>
+                <input matInput type="text" numberic required minlength="10" maxlength="10" #contact="ngModel" ngModel
+                       name="contactNumber"/>
+                <mat-error *ngIf="contact.invalid">
+                  Contact Number is required!
+                </mat-error>
+                <mat-error *ngIf="contact.isNan">
+                  Please enter valid number!
+                </mat-error>
+              </mat-form-field>
+            </div>
+
+            <div class="address">
+              <mat-form-field>
+                <p>Address</p>
+                <input matInput type="text" required minlength="10" #homeAddress="ngModel" ngModel name="homeAddress"/>
+                <mat-error *ngIf="homeAddress.invalid">
+                  Address is required
+                </mat-error>
+              </mat-form-field>
+            </div>
+          </div>
+          <br>
+          <mat-checkbox color='warn' #eligibilty="ngModel" ngModel name="eligibilty">I have read the <a
+            href="https://drive.google.com/file/d/17i1CT-mUSC9bO_5j70VI1WBhcVgOz8bK/view" target="_blank">Eligibilty
+            Criteria</a> and confirm
+            that I am eligible to donate blood
+          </mat-checkbox>
+          <br/>
+
+          <button mat-raised-button color="warn" type="submit">Register</button>
+        </mat-card>
+      </form>
+    </div>
+
+
+    <!--Recent blood groups--------------------------------------------------------------------------------->
+    <div class="col-md-3 pt-3">
+      <!--Heading--------------------->
+      <div class="card" style="background-color: #d6351e">
+        <div class="card-body">
+          <div class="d-flex">
+            <div class="">
+              <div class="font-weight-bold text-white" style="font-size: large">Recent Donors</div>
+
+
+            </div>
+
+          </div>
+        </div>
+      </div>
+      <!--Cards----------------------------->
+      <div *ngFor="let post of posts">
+        <div class="card bg-white">
+
+          <div class="card m-2">
+            <div class="d-flex">
+              <div class="card" style="height: 60px;background-color: #d6351e">
+                <div>
+                  <p class="p-1 text-white text-center" style="font-size: xx-large">{{post.Blood_group}}</p>
+                </div>
+              </div>
+              <div class="p-2">
+                <div class="font-weight-bold" style="font-size: medium">{{post.name}}</div>
+                <div class="font-weight-light" style="font-size: small">{{post.Address}}</div>
+
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+
+  </div>
+
+
+</div>
+<br>
+<br>
+<br><br>
+
+<app-footer></app-footer>

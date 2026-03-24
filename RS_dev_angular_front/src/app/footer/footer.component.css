@@ -1,0 +1,13 @@
+footer {
+  height: 50px;
+  /*position: fixed;*/
+  left: 0px;
+  bottom: 0px;
+  width: 100%;
+  background-color: red;
+  color: white;
+  text-align: center;
+}
+.no{
+  text-align: center;
+}

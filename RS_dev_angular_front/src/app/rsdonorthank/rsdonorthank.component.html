@@ -1,0 +1,158 @@
+<app-header></app-header>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>pa_home</title>
+  <!-- Latest compiled and minified CSS -->
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.2.1/css/bootstrap.min.css">
+
+  <!-- jQuery library -->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+
+  <!-- Popper JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.6/umd/popper.min.js"></script>
+
+  <!-- Latest compiled JavaScript -->
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.2.1/js/bootstrap.min.js"></script>
+
+  <!--font awesome-->
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.0/css/all.css"
+        integrity="sha384-lZN37f5QGtY3VHgisS14W3ExzMWZxybE1SJSEsQp9S+oqd12jhcu+A56Ebc1zFSJ" crossorigin="anonymous">
+
+</head>
+<body style="background-color: #ece7e7">
+<!--navbar-->
+
+<div class="conta text-center ">
+  <h1 class="text-black pt-4">Thank you for registering</h1>
+</div>
+
+<section class="dMain container-fluid py-3">
+
+  <section class="dMain container-fluid">
+
+    <div class="row">
+      <div class="col-md-10 m-auto d-block">
+        <div class="card m-auto d-block">
+          <div class="card-body">
+            <div class="card-title">
+              <h4 class="text-center">Total blood donors registered with Blood Bank till date</h4>
+            </div>
+            <div class="card-text">
+
+              <br>
+
+
+              <!--Dbbas Area-->
+              <div class="container-fluid">
+                <div class="row">
+                  <div class="col-md-3">
+                    <div class="card" style="width: 120px;height: 100px;background-color: #d6351e">
+                      <div>
+                        <p class=" text-white text-center" style="font-size: xx-large">A-</p>
+                        <p class="card-text text-white text-center" style="font-size: large">
+                          {{posts[0].aplus}}</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-3">
+                    <div class="card" style="width: 120px;height: 100px;background-color: #d6351e">
+                      <div>
+                        <p class=" text-white text-center" style="font-size: xx-large">A+</p>
+                        <p class="card-text text-white text-center" style="font-size: large">
+                          {{posts[0].aplus}}</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-3">
+                    <div class="card" style="width: 120px;height: 100px;background-color: #d6351e">
+                      <div>
+                        <p class=" text-white text-center" style="font-size: xx-large">AB-</p>
+                        <p class="card-text text-white text-center" style="font-size: large">
+                          {{posts[0].abminus}}</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-3">
+                    <div class="card" style="width: 120px;height: 100px;background-color: #d6351e">
+                      <div>
+                        <p class=" text-white text-center" style="font-size: xx-large">AB+</p>
+                        <p class="card-text text-white text-center" style="font-size: large">
+                          {{posts[0].abplus}}</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <br>
+              <br>
+
+              <!--Row 2-->
+              <div class="container-fluid">
+                <div class="row">
+                  <div class="col-md-3">
+                    <div class="card" style="width: 120px;height: 100px;background-color: #d6351e">
+                      <div>
+                        <p class=" text-white text-center" style="font-size: xx-large">B-</p>
+                        <p class="card-text text-white text-center" style="font-size: large">
+                          {{posts[0].bminus}}</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-3">
+                    <div class="card" style="width: 120px;height: 100px;background-color: #d6351e">
+                      <div>
+                        <p class=" text-white text-center" style="font-size: xx-large">B+</p>
+                        <p class="card-text text-white text-center" style="font-size: large">
+                          {{posts[0].bplus}}</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-3">
+                    <div class="card" style="width: 120px;height: 100px;background-color: #d6351e">
+                      <div>
+                        <p class=" text-white text-center" style="font-size: xx-large">O-</p>
+                        <p class="card-text text-white text-center" style="font-size: large">
+                          {{posts[0].ominus}}</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-3">
+                    <div class="card" style="width: 120px;height: 100px;background-color: #d6351e">
+                      <div>
+                        <p class=" text-white text-center" style="font-size: xx-large">O+</p>
+                        <p class="card-text text-white text-center" style="font-size: large">
+                          {{posts[0].oplus}}</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+
+      <!--Recent blood groups--------------------------------------------------------------------------------->
+
+    </div>
+  </section>
+
+</section>
+
+
+
+</body>
+</html>
+
+<br>
+<br>
+<br>
+
+<app-footer></app-footer>
